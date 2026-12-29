@@ -27,9 +27,18 @@
 | 冬の夜 | [雨情](https://opentracks.com/bgm/detail/23898) | のる |
 | 夕方 | [波打つ鼓動](https://opentracks.com/bgm/detail/21607) | 蒲鉾さちこ |
 | 流れ星の夜 | [Light Garden](https://opentracks.com/bgm/detail/22711) | Fukagawa |
-| はじめとおわり | [When Brilliance Blooms](https://opentracks.com/bgm/detail/18629) | NEKOZOU |
+| オープニング | [アトリエと電脳世界](https://opentracks.com/bgm/detail/10000) | しゃろう |
+| オープニングの演出 | [モーツァルト「Dies irae」](https://opentracks.com/bgm/detail/5555) | Merry bad ending |
 | おばあちゃんとの物語 | [ドラマティック・シティ](https://opentracks.com/bgm/detail/18241) | 蒲鉾さちこ |
-| お店 | [アトリエと電脳世界](https://opentracks.com/bgm/detail/10000) | しゃろう |
 | 交配のミニゲーム | [ぽこぽこ珍道中](https://opentracks.com/bgm/detail/24183) | alaki paca |
+| エンドロール | [When Brilliance Blooms](https://opentracks.com/bgm/detail/18629) | NEKOZOU |
 
-曲の権利は、それぞれの作者にあります。このゲームから曲を取り出して使わないでください。使いたいときは、上のリンクの配布ページから入手してください。
+## 効果音
+
+| 音 | もとの音 | 配布元 |
+|---|---|---|
+| 本をひらく音 | [紙のページをめくる音](https://opentracks.com/se/detail/1191) | Notzan ACT / OpenTracks |
+| 本が光る音 | きらーん2 | [効果音ラボ](https://soundeffect-lab.info/) |
+| ページをめくる音 | 紙を広げる2 | [効果音ラボ](https://soundeffect-lab.info/) |
+
+曲と効果音の権利は、それぞれの作者にあります。このゲームから取り出して使わないでください。使いたいときは、上のリンクの配布ページから入手してください。
