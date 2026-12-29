@@ -550,7 +550,7 @@ const JBody={ready:0,dead:0,fd:1,ZS,on:false,duck:0,quiet:1,mouth:0,want:'calm',
   J.dim=(o.night||0)>.35?1:0;
   if(o.see){const h=J.rig.wp[J.rig.ix.head][1];J.see=[o.see[0]/ZS,o.see[1]/ZS+(28-h),o.see[2]/ZS]}else J.see=ez?[ez[0],ez[1]+(28-J.rig.wp[J.rig.ix.head][1]),ez[2]]:null;
   f.cir.want=0;const m=J.ms;if(c.n!=='mask'&&!m.wp&&m.worn!==this.want&&this.want)J.wipe(this.want,.24,[.92,-.39]);
-  const u0=c.u;J.step(dt,ez);const ev=EV[c.n],T=ev&&ev.T,u=T?J.e%T:J.e;if(ev&&!o.calm){for(const[t,fn]of ev.l||[])if(u>=u0?(t>u0&&t<=u):(t>u0||t<=u))fn(J,f);if(ev.run)ev.run(J,f,dt,J.e)}c.u=u;
+  const u0=c.u;J.step(dt,ez);const ev=EV[c.n],T=ev&&ev.T,u=T?J.e%T:J.e;if(ev&&!o.calm){for(const[t,fn]of ev.l||[])if(u>=u0?(t>u0&&t<=u):(t>u0||t<=u))fn(J,f);if(ev.run)ev.run(J,f,dt,J.e)}if(this.hear)this.hear(c,u0,u);c.u=u;
   if(c.done&&c.o.len&&J.e>=c.o.len){const d=c.done;c.done=null;d()}
   {const q=f.cir;q.k+=(q.want-q.k)*(1-Math.exp(-dt*5));if(q.k>.02)f.now('circle',q.p,{s:q.s*(.7+.3*q.k),c:q.c,d:q.d,a:.8*q.k,add:.9,pr:q.k,sd:J.t*1.1,push:-2});q.c=Fx.GOLD;q.d=[.95,.16,.30]}
   f.step(dt);if(f.sh>0)this.sh=f.sh},
